@@ -1,0 +1,70 @@
+<mxfile host="app.diagrams.net" agent="task4-generator">
+  <diagram id="ishikawa" name="Исикава миграция">
+    <mxGraphModel dx="143" dy="229" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="OCQsIqwh_eSJHR0OI_IY-22" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="600" width="1140" x="2929.9998779296875" y="1919.9999389648438" as="geometry" />
+        </mxCell>
+        <mxCell id="OCQsIqwh_eSJHR0OI_IY-6" parent="OCQsIqwh_eSJHR0OI_IY-22" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fillColor=#4472C4;strokeColor=#2f5597;fontColor=#ffffff;align=center;verticalAlign=middle;fontSize=11;" value="&lt;b&gt;Следствие&lt;/b&gt;&#xa;&#xa;Риск снижения производительности и надёжности системы при миграции монолита «Медикаменте» на микросервисную архитектуру" vertex="1">
+          <mxGeometry height="148" width="300" x="840" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="OCQsIqwh_eSJHR0OI_IY-7" parent="OCQsIqwh_eSJHR0OI_IY-22" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#1a5590;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" value="&lt;b&gt;Люди&lt;/b&gt;&lt;br&gt;• Недостаточный опыт микросервисов и облачной инфраструктуры&lt;br&gt;• Команды по слоям, а не по доменам&lt;br&gt;• Нет единых приоритетов и дорожной карты миграции&lt;br&gt;• Эксплуатация и поддержка не готовы к распределённой системе" vertex="1">
+          <mxGeometry height="120" width="300" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="OCQsIqwh_eSJHR0OI_IY-8" parent="OCQsIqwh_eSJHR0OI_IY-22" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#1a5590;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" value="&lt;b&gt;Технологии&lt;/b&gt;&#xa;• Общая монолитная БД для нескольких сервисов&#xa;• Избыточная связанность (chatty API, длинные цепочки вызовов)&#xa;• Неоптимальные SQL и алгоритмы&#xa;• Недостаточная наблюдаемость: логи, метрики, трассировка&#xa;• Некорректная конфигурация контейнеров и оркестратора" vertex="1">
+          <mxGeometry height="140" width="300" x="382" as="geometry" />
+        </mxCell>
+        <mxCell id="OCQsIqwh_eSJHR0OI_IY-9" parent="OCQsIqwh_eSJHR0OI_IY-22" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#1a5590;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" value="&lt;b&gt;Окружение&lt;/b&gt;&#xa;• Несоответствие ресурсов целевой нагрузке; нет изоляции ресурсов между сервисами&#xa;• Узкие места сети между филиалами; нет резервирования критичных компонентов&#xa;• Сложная синхронизация старой и новой систем&#xa;• Несогласованные схемы и форматы данных&#xa;• Централизованный интеграционный «комбайн» как bottleneck&#xa;• Нет единого источника правды; нет контрактного тестирования API" vertex="1">
+          <mxGeometry height="150" width="320" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="OCQsIqwh_eSJHR0OI_IY-10" parent="OCQsIqwh_eSJHR0OI_IY-22" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#1a5590;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" value="&lt;b&gt;Процессы&lt;/b&gt;&#xa;• Редкие крупные релизы, высокий time-to-market&#xa;• Высокий Lead Time из-за ручных шагов и согласований&#xa;• Нет регулярного нагрузочного тестирования&#xa;• Нет формализованного плана миграции и отката" vertex="1">
+          <mxGeometry height="110" width="300" x="392" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="OCQsIqwh_eSJHR0OI_IY-11" edge="1" parent="OCQsIqwh_eSJHR0OI_IY-22" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#1a5590;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="80" y="294" as="sourcePoint" />
+            <mxPoint x="8" y="242" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OCQsIqwh_eSJHR0OI_IY-12" edge="1" parent="OCQsIqwh_eSJHR0OI_IY-22" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#1a5590;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="80" y="294" as="sourcePoint" />
+            <mxPoint x="8" y="346" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OCQsIqwh_eSJHR0OI_IY-14" edge="1" parent="OCQsIqwh_eSJHR0OI_IY-22" source="OCQsIqwh_eSJHR0OI_IY-7" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#1a5590;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="372.0001220703125" y="286.00006103515625" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OCQsIqwh_eSJHR0OI_IY-16" edge="1" parent="OCQsIqwh_eSJHR0OI_IY-22" source="OCQsIqwh_eSJHR0OI_IY-9" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#1a5590;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="382.0001220703125" y="296.00006103515625" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OCQsIqwh_eSJHR0OI_IY-18" edge="1" parent="OCQsIqwh_eSJHR0OI_IY-22" style="endArrow=classic;html=1;strokeWidth=3;strokeColor=#1a5590;rounded=0;" target="OCQsIqwh_eSJHR0OI_IY-6" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="582.0001220703125" y="294.00006103515625" />
+            </Array>
+            <mxPoint x="82.0001220703125" y="296.00006103515625" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OCQsIqwh_eSJHR0OI_IY-20" edge="1" parent="OCQsIqwh_eSJHR0OI_IY-22" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#1a5590;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="555.4601220703125" y="443.4931670318574" as="sourcePoint" />
+            <mxPoint x="702.0001220703125" y="296.00006103515625" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OCQsIqwh_eSJHR0OI_IY-21" edge="1" parent="OCQsIqwh_eSJHR0OI_IY-22" source="OCQsIqwh_eSJHR0OI_IY-8" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#1a5590;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="542.0001220703125" y="140.00006103515625" as="sourcePoint" />
+            <mxPoint x="702.0001220703125" y="296.00006103515625" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
